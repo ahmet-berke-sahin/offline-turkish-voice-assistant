@@ -1,0 +1,21 @@
+# Python sanal ortamı: her bilgisayarda yeniden kurulur, repoya girmez
+.venv/
+
+# Python'un otomatik ürettiği önbellek dosyaları
+__pycache__/
+*.pyc
+
+# Ses ve konuşma modelleri: büyük dosyalar, ayrı indirilecek (README'de anlatılacak)
+models/
+
+# Test için kaydedilen ses dosyaları
+recordings/
+*.wav
+
+# Gizli bilgiler (ileride hava durumu için API anahtarı gerekirse)
+.env
+
+# Editör ve işletim sistemi dosyaları
+.vscode/
+Thumbs.db
+desktop.ini
